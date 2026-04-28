@@ -1,0 +1,9 @@
+#Logs
+logs
+*.log
+
+#Dependency directories
+# Mac finder
+.DS_Store
+
+node_modules
